@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love Quote</title>
+  <style>
+    body {
+      background: linear-gradient(to bottom right, #ffdde1, #ee9ca7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      font-family: 'Segoe Script', cursive;
+      color: #fff;
+    }
+    .heart {
+      text-align: center;
+    }
+    .heart-shape {
+      font-size: 80px;
+      color: #ff4d6d;
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+    .quote {
+      margin-top: 20px;
+      font-size: 24px;
+      max-width: 400px;
+    }
+  </style>
+</head>
+<body>
+  <div class="heart">
+    <div class="heart-shape">❤️</div>
+    <div class="quote">
+      "Love is not about how many days, months, or years you’ve been together. 
+      Love is about how much you love each other every single day."
+    </div>
+  </div>
+</body>
+</html>
